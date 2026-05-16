@@ -1,0 +1,31 @@
+﻿  ConsoleApplication1.cpp
+C:\Users\vladislavkochenov\source\repos\Kochenov_ASUb-24-2\ConsoleApplication1\Mesh.h(30,50): warning C4267: 'argument': conversion from 'size_t' to 'GLsizei', possible loss of data
+  (compiling source file 'ConsoleApplication1.cpp')
+  
+C:\Users\vladislavkochenov\source\repos\Kochenov_ASUb-24-2\ConsoleApplication1\Model.h(35,57): warning C4018: '<': signed/unsigned mismatch
+  (compiling source file 'ConsoleApplication1.cpp')
+  
+     Creating library C:\Users\vladislavkochenov\source\repos\Kochenov_ASUb-24-2\x64\Debug\ConsoleApplication1.lib and object C:\Users\vladislavkochenov\source\repos\Kochenov_ASUb-24-2\x64\Debug\ConsoleApplication1.exp
+LINK : warning LNK4217: symbol 'glewInit' defined in 'glew.obj' is imported by 'ConsoleApplication1.obj' in function 'main'
+LINK : warning LNK4217: symbol '__glewBindBuffer' defined in 'glew.obj' is imported by 'ConsoleApplication1.obj' in function '"private: void __cdecl Mesh::setupMesh(void)" (?setupMesh@Mesh@@AEAAXXZ)'
+LINK : warning LNK4217: symbol '__glewBufferData' defined in 'glew.obj' is imported by 'ConsoleApplication1.obj' in function '"private: void __cdecl Mesh::setupMesh(void)" (?setupMesh@Mesh@@AEAAXXZ)'
+LINK : warning LNK4217: symbol '__glewGenBuffers' defined in 'glew.obj' is imported by 'ConsoleApplication1.obj' in function '"private: void __cdecl Mesh::setupMesh(void)" (?setupMesh@Mesh@@AEAAXXZ)'
+LINK : warning LNK4217: symbol '__glewAttachShader' defined in 'glew.obj' is imported by 'ConsoleApplication1.obj' in function '"public: __cdecl Shader::Shader(char const *,char const *)" (??0Shader@@QEAA@PEBD0@Z)'
+LINK : warning LNK4217: symbol '__glewCompileShader' defined in 'glew.obj' is imported by 'ConsoleApplication1.obj' in function '"public: __cdecl Shader::Shader(char const *,char const *)" (??0Shader@@QEAA@PEBD0@Z)'
+LINK : warning LNK4217: symbol '__glewCreateProgram' defined in 'glew.obj' is imported by 'ConsoleApplication1.obj' in function '"public: __cdecl Shader::Shader(char const *,char const *)" (??0Shader@@QEAA@PEBD0@Z)'
+LINK : warning LNK4217: symbol '__glewCreateShader' defined in 'glew.obj' is imported by 'ConsoleApplication1.obj' in function '"public: __cdecl Shader::Shader(char const *,char const *)" (??0Shader@@QEAA@PEBD0@Z)'
+LINK : warning LNK4217: symbol '__glewDeleteShader' defined in 'glew.obj' is imported by 'ConsoleApplication1.obj' in function '"public: __cdecl Shader::Shader(char const *,char const *)" (??0Shader@@QEAA@PEBD0@Z)'
+LINK : warning LNK4217: symbol '__glewEnableVertexAttribArray' defined in 'glew.obj' is imported by 'ConsoleApplication1.obj' in function '"private: void __cdecl Mesh::setupMesh(void)" (?setupMesh@Mesh@@AEAAXXZ)'
+LINK : warning LNK4217: symbol '__glewGetUniformLocation' defined in 'glew.obj' is imported by 'ConsoleApplication1.obj' in function '"public: void __cdecl Shader::setFloat(class std::basic_string<char,struct std::char_traits<char>,class std::allocator<char> > const &,float)const " (?setFloat@Shader@@QEBAXAEBV?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@M@Z)'
+LINK : warning LNK4217: symbol '__glewLinkProgram' defined in 'glew.obj' is imported by 'ConsoleApplication1.obj' in function '"public: __cdecl Shader::Shader(char const *,char const *)" (??0Shader@@QEAA@PEBD0@Z)'
+LINK : warning LNK4217: symbol '__glewShaderSource' defined in 'glew.obj' is imported by 'ConsoleApplication1.obj' in function '"public: __cdecl Shader::Shader(char const *,char const *)" (??0Shader@@QEAA@PEBD0@Z)'
+LINK : warning LNK4217: symbol '__glewUniform1f' defined in 'glew.obj' is imported by 'ConsoleApplication1.obj' in function '"public: void __cdecl Shader::setFloat(class std::basic_string<char,struct std::char_traits<char>,class std::allocator<char> > const &,float)const " (?setFloat@Shader@@QEBAXAEBV?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@M@Z)'
+LINK : warning LNK4217: symbol '__glewUniform3fv' defined in 'glew.obj' is imported by 'ConsoleApplication1.obj' in function '"public: void __cdecl Shader::setVec3(class std::basic_string<char,struct std::char_traits<char>,class std::allocator<char> > const &,struct glm::vec<3,float,0> const &)const " (?setVec3@Shader@@QEBAXAEBV?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@AEBU?$vec@$02M$0A@@glm@@@Z)'
+LINK : warning LNK4217: symbol '__glewUniformMatrix3fv' defined in 'glew.obj' is imported by 'ConsoleApplication1.obj' in function '"public: void __cdecl Shader::setMat3(class std::basic_string<char,struct std::char_traits<char>,class std::allocator<char> > const &,struct glm::mat<3,3,float,0> const &)const " (?setMat3@Shader@@QEBAXAEBV?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@AEBU?$mat@$02$02M$0A@@glm@@@Z)'
+LINK : warning LNK4217: symbol '__glewUniformMatrix4fv' defined in 'glew.obj' is imported by 'ConsoleApplication1.obj' in function '"public: void __cdecl Shader::setMat4(class std::basic_string<char,struct std::char_traits<char>,class std::allocator<char> > const &,struct glm::mat<4,4,float,0> const &)const " (?setMat4@Shader@@QEBAXAEBV?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@AEBU?$mat@$03$03M$0A@@glm@@@Z)'
+LINK : warning LNK4217: symbol '__glewUseProgram' defined in 'glew.obj' is imported by 'ConsoleApplication1.obj' in function '"public: void __cdecl Shader::use(void)" (?use@Shader@@QEAAXXZ)'
+LINK : warning LNK4217: symbol '__glewVertexAttribPointer' defined in 'glew.obj' is imported by 'ConsoleApplication1.obj' in function '"private: void __cdecl Mesh::setupMesh(void)" (?setupMesh@Mesh@@AEAAXXZ)'
+LINK : warning LNK4217: symbol '__glewBindVertexArray' defined in 'glew.obj' is imported by 'ConsoleApplication1.obj' in function '"public: void __cdecl Mesh::Draw(void)" (?Draw@Mesh@@QEAAXXZ)'
+LINK : warning LNK4217: symbol '__glewGenVertexArrays' defined in 'glew.obj' is imported by 'ConsoleApplication1.obj' in function '"private: void __cdecl Mesh::setupMesh(void)" (?setupMesh@Mesh@@AEAAXXZ)'
+LINK : warning LNK4217: symbol 'glewExperimental' defined in 'glew.obj' is imported by 'ConsoleApplication1.obj' in function 'main'
+  ConsoleApplication1.vcxproj -> C:\Users\vladislavkochenov\source\repos\Kochenov_ASUb-24-2\x64\Debug\ConsoleApplication1.exe
